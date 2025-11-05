@@ -1,6 +1,14 @@
 # Trustworthy Digital Twin - Java
 
-This project shows how to implement IoT Digital Twins using the WLDT Java Library: https://github.com/wldt
+The **Trustworthy Digital Twin (TDT)** is a Java-based demonstrator and prototype focusing on exploring and evaluating the concept of data flow trustworthiness. 
+The TDT acts as the digital counterpart of a physical device that provides telemetry data (e.g., from an accelerometer), integrating functionalities for monitoring, dynamic configuration, and performance metrics computation. 
+
+The main goal of this repository is to provide a practical reference for the design, implementation, and observation of distributed Digital Twins capable of: 
+
+- reliably collecting and managing IoT data
+- performing local computations to emulate complex workloads
+- exposing metrics and state information through standard digital interfaces such as HTTP, Prometheus, and MQTT.
+
 The DT has the following characteristics:
 
 - MQTT Physical Adapter to read data from a physical device providing accelerometer telemetry data 
