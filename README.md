@@ -1,4 +1,4 @@
-# IIoT Device Digital Twin
+# Trustworthy Digital Twin - Java
 
 This project shows how to implement IoT Digital Twins using the WLDT Java Library: https://github.com/wldt
 The DT has the following characteristics:
